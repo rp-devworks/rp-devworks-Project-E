@@ -1,0 +1,106 @@
+/* ===== Reset & Base ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url('../images/class.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+/* ===== Main Container ===== */
+.container {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.page-title {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 38px;
+  font-weight: bold;
+  margin: 0 0 20px;
+  color: #1d3557;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+/* ===== Group ===== */
+.group {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.group:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+.group h2 {
+  font-size: 26px;
+  color: #000;
+  margin: 0 0 16px;
+  border-left: 6px solid #ff9800;
+  padding-left: 12px;
+}
+
+.group.pcm { border-top: 5px solid #2196f3; }
+
+/* ===== Subject Cards ===== */
+.subject {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 12px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform .25s ease, background .25s ease;
+}
+
+.subject:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.subject h3 {
+  font-size: 20px;
+  margin: 0 0 10px;
+  color: #000;
+  border-bottom: 2px solid #ffb703;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.subject ul {
+  list-style-type: "📘 ";
+  margin: 10px 0 0 20px;
+  padding: 0;
+}
+
+.subject ul li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: color .2s ease;
+}
+
+.subject ul li:hover {
+  color: #1d3557;
+  font-weight: 500;
+}

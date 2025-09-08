@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up - Centto Education Library</title>
+  <link rel="stylesheet" href="signup.css" />
+</head>
+<body>
+  <main class="login-box">
+    <header class="header">
+      <h1>Create Account</h1>
+    </header>
+
+    <form class="signup-form" action="home.html" method="POST" autocomplete="off">
+      <!-- Full Name -->
+      <div class="input-container">
+        <input type="text" name="fullname" placeholder="Full Name" required />
+      </div>
+
+      <!-- Email -->
+      <div class="input-container">
+        <input type="email" name="email" placeholder="Email" required />
+      </div>
+
+      <!-- Username -->
+      <div class="input-container">
+        <input type="text" name="username" placeholder="Username" required />
+      </div>
+
+      <!-- Password -->
+      <div class="input-container">
+        <input type="password" name="password" placeholder="Password" required />
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-container">
+        <input type="password" name="confirm-password" placeholder="Confirm Password" required />
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn-submit">Sign Up</button>
+    </form>
+
+    <p class="switch-text">
+      Already have an account? 
+      <a href="login.html" class="switch-link">Login</a>
+    </p>
+    
+    <!-- Back Button -->
+      <a href="main.html" class="btn back-btn">← Back</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Centto Education Library</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <main class="login-box">
+    <header class="login-header">
+      <h1>Login</h1>
+    </header>
+
+    <form action="home.html" method="POST" autocomplete="off">
+      <!-- Username -->
+      <div class="input-container">
+        <input 
+          type="text" 
+          id="username" 
+          name="username" 
+          placeholder="Username" 
+          required 
+          autocomplete="username"
+        />
+        <span class="input-icon">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+          </svg>
+        </span>
+      </div>
+
+      <!-- Password -->
+      <div class="input-container">
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Password" 
+          required 
+          autocomplete="current-password"
+        />
+        <span class="input-icon">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <rect x="6" y="11" width="12" height="7" rx="3" />
+            <path d="M9 11V7a3 3 0 016 0v4" />
+          </svg>
+        </span>
+      </div>
+
+      <!-- Login Button -->
+      <button type="submit" class="btn login-btn">Log In</button>
+    </form>
+
+      <!-- Back Button -->
+      <a href="main.html" class="btn back-btn">← Back</a>
+  </main>
+</body>
+</html>

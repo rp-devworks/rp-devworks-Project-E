@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('../images/class.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  color: #145a32;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 20px;
+}
+
+.notes {
+  max-width: 1200px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 15px 20px;
+  border-left: 5px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-width: 260px;
+  flex: 1 1 260px;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.note-card h3 {
+  font-size: 18px;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Borders */
+.blue-border { border-color: #3498db; }
+.green-border { border-color: #27ae60; }
+.orange-border { border-color: #e67e22; }
+.red-border { border-color: #e74c3c; }
+.purple-border { border-color: #8e44ad; }
+
+/* Button Colors */
+.blue-btn { background: #2980b9; }
+.green-btn { background: #2ecc71; }
+.orange-btn { background: #d35400; }
+.red-btn { background: #c0392b; }
+.purple-btn { background: #6c3483; }

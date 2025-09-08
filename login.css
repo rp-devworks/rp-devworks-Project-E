@@ -1,0 +1,123 @@
+/* Background */
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: url('images/background.png') 
+              no-repeat center center/cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Login Box */
+.login-box {
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 15px;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.login-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+/* Input Container */
+.input-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-container input {
+  width: 85%;
+  padding: 12px 45px 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  color: #111827;
+  background: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+}
+
+.input-container input:focus {
+  border: 2px solid #10b981; /* teal-green focus */
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+}
+
+/* Input Icons */
+.input-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  color: #047857;
+}
+
+.input-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease-in-out;
+  margin-top: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(to right, #0f766e, #047857);
+}
+
+.login-btn:hover {
+  background: linear-gradient(to right, #047857, #0f766e);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+.back-btn {
+  display:flex;
+  justify-content: center;
+  padding: 13px 1px;   /* smaller padding */
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 25px;
+  background: linear-gradient(to right, #6b7280, #374151);  /* Black */
+  color: #fff;              /* White text */
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background: linear-gradient(to right, #374151, #6b7280);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+

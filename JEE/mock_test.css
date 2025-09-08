@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('../images/class.png');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 1200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.container h1 {
+  margin-bottom: 10px;
+}
+
+.mock-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.mock-card {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.mock-card:hover {
+  transform: translateY(-5px);
+}
+
+.mock-card h2 {
+  margin-bottom: 10px;
+}
+
+.mock-card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.mock-card a:hover {
+  background: #0056b3;
+}
+
+/* Color accents */
+.beginner { border-top: 5px solid #17a2b8; }   /* Blueish */
+.simple   { border-top: 5px solid #28a745; }   /* Green */
+.moderate { border-top: 5px solid #ffc107; }   /* Yellow */
+.advanced { border-top: 5px solid #fd7e14; }   /* Orange */
+.hardest  { border-top: 5px solid #dc3545; }   /* Red */

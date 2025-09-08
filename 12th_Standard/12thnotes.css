@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('../images/class.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.notes {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  gap: 20px;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 20px;
+  border-left: 5px solid transparent;
+  transition: transform 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+}
+
+.note-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-right: 15px;
+}
+
+.note-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.note-subtitle {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.note-desc {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Color Variants */
+.blue-border { border-color: #3b82f6; }
+.green-border { border-color: #22c55e; }
+.orange-border { border-color: #f97316; }
+.red-border { border-color: #ef4444; }
+
+.blue-bg { background: #dbeafe; }
+.green-bg { background: #dcfce7; }
+.orange-bg { background: #ffedd5; }
+.red-bg { background: #fee2e2; }
+
+.blue-text { color: #2563eb; }
+.green-text { color: #16a34a; }
+.orange-text { color: #ea580c; }
+.red-text { color: #dc2626; }
+
+.blue-btn { background: #2563eb; }
+.green-btn { background: #16a34a; }
+.orange-btn { background: #ea580c; }
+.red-btn { background: #dc2626; }
+
+.btn:hover {
+  opacity: 0.9;
+}

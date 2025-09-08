@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('../images/class.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.Videos {
+  max-width: 900px;
+  margin: auto;
+}
+
+.Videos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.Videos-card {
+  background: rgba(255, 255, 255, 0.85); /* transparent card */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 20px;
+  border-left: 5px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Videos-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.Videos-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.Videos-desc {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Borders */
+.blue-border   { border-color: #3b82f6; }
+.green-border  { border-color: #22c55e; }
+.orange-border { border-color: #f97316; }
+.red-border    { border-color: #ef4444; }
+.purple-border { border-color: #9333ea; }
+.teal-border   { border-color: #14b8a6; }
+.cyan-border   { border-color: #06b6d4; }
+.pink-border   { border-color: #ec4899; }
+.yellow-border { border-color: #eab308; }
+.indigo-border { border-color: #4f46e5; }
+
+/* Buttons */
+.blue-btn   { background: #2563eb; }
+.green-btn  { background: #16a34a; }
+.orange-btn { background: #ea580c; }
+.red-btn    { background: #dc2626; }
+.purple-btn { background: #7e22ce; }
+.teal-btn   { background: #0d9488; }
+.cyan-btn   { background: #0891b2; }
+.pink-btn   { background: #db2777; }
+.yellow-btn { background: #ca8a04; color: #000; }
+.indigo-btn { background: #4338ca; }

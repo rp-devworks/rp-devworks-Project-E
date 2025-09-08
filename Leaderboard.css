@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('images/background.png') no-repeat center center;
+  background-size: contain;   /* full image visible */
+  background-attachment: fixed; /* stays fixed while scrolling */ 
+  color: 000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  width: 80%;       /* Broader width */
+  max-width: 900px;
+  padding: 20px;
+  border-radius: 15px;
+  
+  /* Glassmorphism effect */
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(10px);          /* blur effect */
+  -webkit-backdrop-filter: blur(10px);  /* for Safari support */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* subtle shadow */
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+.tabs, .time-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.tabs button, .time-tabs button {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: 000;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tabs button:hover, .time-tabs button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.tabs .active, .time-tabs .active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  overflow: hidden;
+  font-size: 18px; /* Bigger text */
+}
+
+th, td {
+  padding: 16px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+  opacity: 0.85;
+  font-size: 20px;
+}
+
+tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

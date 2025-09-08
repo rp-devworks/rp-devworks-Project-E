@@ -1,0 +1,126 @@
+/* ===== Reset & Base ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: url('../images/class.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* ===== Main Container as GRID ===== */
+.container {
+  background: rgba(255, 255, 255, 0.30);      /* transparent glass */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  max-width: 1200px;                           /* wider so both groups fit */
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.20);
+
+  display: grid;                               /* grid layout */
+  grid-template-columns: 1fr;                  /* 1 col on mobile */
+  gap: 24px;                                   /* space between items */
+}
+
+/* Title spans full width even when grid has 2 columns */
+.page-title {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0 0 10px;
+  color: #1e3a8a;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Make groups sit side-by-side on wider screens ===== */
+@media (min-width: 860px) {
+  .container {
+    grid-template-columns: 1fr 1fr;            /* PCM | PCB */
+  }
+}
+
+/* ===== Group (PCM / PCB) ===== */
+.group {
+  background: rgba(255, 255, 255, 0.25);       /* slightly more transparent */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.20);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.group:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.group h2 {
+  font-size: 26px;
+  color: #0f766e;
+  margin: 0 0 16px;
+  border-left: 6px solid #0ea5e9;
+  padding-left: 12px;
+}
+
+/* Optional accents for PCM/PCB */
+.group.pcm { border-top: 5px solid #2196f3; }
+.group.pcb { border-top: 5px solid #4caf50; }
+
+/* ===== Subject cards ===== */
+.subject {
+  background: rgba(255, 255, 255, 0.20);       /* transparent card */
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 12px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+.subject:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.subject h3 {
+  font-size: 20px;
+  margin: 0 0 10px;
+  color: #2563eb;
+  border-bottom: 2px solid #60a5fa;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.subject ul {
+  list-style-type: "📘 ";
+  margin: 10px 0 0 20px;
+  padding: 0;
+}
+
+.subject ul li {
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: color .2s ease;
+}
+
+.subject ul li:hover {
+  color: #0f766e;
+  font-weight: 500;
+}
+
+/* ===== Text tone for readability on glass ===== */
+.container h2,
+.container h3,
+.container p,
+.container li {
+  color: rgba(0, 0, 0, 0.85);
+}

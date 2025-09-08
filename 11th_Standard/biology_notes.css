@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: url('../images/class.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 30px auto 15px auto;
+  max-width: 1200px;
+  color: #444;
+  border-left: 6px solid #4CAF50;
+  padding-left: 10px;
+}
+
+/* Grid Layout */
+.notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Note Card */
+.note-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border-left: 6px solid transparent;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.note-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.note-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.note-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Button */
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+.btn:hover { opacity: 0.9; }
+
+/* Border Colors */
+.green-border  { border-color: #22c55e; }
+.blue-border   { border-color: #3b82f6; }
+.orange-border { border-color: #f97316; }
+.red-border    { border-color: #ef4444; }
+.purple-border { border-color: #9333ea; }
+.teal-border   { border-color: #14b8a6; }
+.cyan-border   { border-color: #06b6d4; }
+.yellow-border { border-color: #eab308; }
+
+/* Button Colors */
+.green-btn  { background: #16a34a; }
+.blue-btn   { background: #2563eb; }
+.orange-btn { background: #ea580c; }
+.red-btn    { background: #dc2626; }
+.purple-btn { background: #7e22ce; }
+.teal-btn   { background: #0d9488; }
+.cyan-btn   { background: #0891b2; }
+.yellow-btn { background: #ca8a04; color: #000; }
