@@ -1,8 +1,8 @@
 body {
   font-family: Arial, sans-serif;
-  background: url('images/background.png') no-repeat center center;
-background-size: contain;   /* full image visible */
-background-attachment: fixed; /* stays fixed while scrolling */
+  background: url('images/E-page.png') no-repeat center center;
+  background-size: cover;   /* makes image cover the whole screen */
+  background-attachment: fixed;
   margin: 0;
   padding: 20px;
 }
@@ -10,7 +10,7 @@ background-attachment: fixed; /* stays fixed while scrolling */
 .section-title {
   font-size: 26px;
   font-weight: bold;
-  color: #222;
+  color: #fff;
   margin-bottom: 20px;
   text-align: center;
 }
